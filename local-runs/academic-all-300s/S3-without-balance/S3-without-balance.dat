@@ -1,9 +1,0 @@
-dataset = "S3-without-balance";
-numberOfCompartments = 3;
-numberOfCargoes = 4;
-minimumFraction = 0.3;
-weightCapacity = [12, 19.2, 9.6];
-volumeCapacity = [8160, 10440, 6360];
-available = [18, 15, 23, 12];
-volumePerTonne = [480, 650, 580, 390];
-profit = [310, 380, 350, 285];

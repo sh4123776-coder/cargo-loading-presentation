@@ -1,116 +1,40 @@
-path,dataset_id,cargoes,compartments,minimum_fraction,sha256
-genetic-algorithm/opl/S0.dat,S0,4,3,0.3,24c13560f902094a3f97fdfea34f2e212899462fbc09eff380a9539ee8036be1
-genetic-algorithm/opl/S1.dat,S1,6,3,0.3,1853c34f8c556458f882ada49d7525a55acd30044bdac0f6bff7e70a0a3330c3
-genetic-algorithm/opl/S2.dat,S2,8,3,0.3,cfc9a2305127fd4e045c0e484e8a710a10a30bbbd7a5e1d8d185af0f895b0436
-genetic-algorithm/opl/S3.dat,S3,4,3,0.3,43572d16974c4d35924ff222b805659a68bfd5e69b4e4b92f410b3ea27fd9707
-genetic-algorithm/opl/S4.dat,S4,4,3,0.3,d043ec236e23273c4b518689791a54e4319ebb11b1a0017b8a5c150ddc0df550
-genetic-algorithm/opl/S5.dat,S5,6,3,0.3,47dc8e3e630402314fd7645dce72c2df76316567de8a1f76320cc685316b6f7e
-genetic-algorithm/opl/with-balance.dat,,,,,f244b110b79982d3399d5e77e2393f9041a82503aae44f31dd92c6edcac7e1a5
-genetic-algorithm/opl/without-balance.dat,,,,,8dc9bd001a3dc9778df1b3a0a724180d69276a44cf28a47e3a5b197c93ee8fb9
-local-runs/academic-all-300s/N000032/N000032.dat,N000032,32,3,0.3,45570b6151e1fbf6baf4d137c171c8e5ab01731dfa2c70abbe022440cb7cf7f8
-local-runs/academic-all-300s/N000128/N000128.dat,N000128,128,3,0.3,f93def564018b40d77ccc9cad098b274d1609cdd5c802f6e6fdd73ac401034f7
-local-runs/academic-all-300s/N000256/N000256.dat,N000256,256,3,0.3,cd480ed9440e5f668e4f33a45570876ec5f3310451d341455abf8f2aff5036c1
-local-runs/academic-all-300s/N000333/N000333.dat,N000333,333,3,0.3,bc9ff79d98c2fa39a009619ef9c3aa1e0edc56126e29c7e90f619de4e26fcc0b
-local-runs/academic-all-300s/N000334/N000334.dat,N000334,334,3,0.3,6d922bceb2a48f3ed8fdfcc7e04e1c6acf6e359439afc26397113dfd4862d138
-local-runs/academic-all-300s/N002000/N002000.dat,N002000,2000,3,0.3,e36702c27ac76cc2162f5a915afc84c44e05bec744fab6272b2143db56ed306c
-local-runs/academic-all-300s/N008000/N008000.dat,N008000,8000,3,0.3,4faeb031a81839c08bedbaefdad9baa56cd0049244367259e056a72a5a55a7fd
-local-runs/academic-all-300s/N016000/N016000.dat,N016000,16000,3,0.3,e591c7fed0339a14fd66ea95fe3317c035d278be3637aa068e0e22e9b79f588e
-local-runs/academic-all-300s/N032000/N032000.dat,N032000,32000,3,0.3,0392d1d347a4f941d9423ac0f0f2125c8449dea5a7d0d6cc605b53b681508a9f
-local-runs/academic-all-300s/N064000/N064000.dat,N064000,64000,3,0.3,c5a4080fc6d13bd8e1150c7f601fbed11eeda95cd5f46b3573a0ec776ed697e6
-local-runs/academic-all-300s/N128000/N128000.dat,N128000,128000,3,0.3,974a522a051dfae832b9588716b1365fc21e878bbd078ad99e004bccdfc0be45
-local-runs/academic-all-300s/N256000/N256000.dat,N256000,256000,3,0.3,2b3cee372f90af127352318eed5b379b2914a86f44b8001e341bb5bb5f64dfbe
-local-runs/academic-all-300s/S0-with-balance/S0-with-balance.dat,S0-with-balance,4,3,0.3,ae0a1458f48d13d01aca19ca7bdc0b5172748b5fc5cb2490ce50f39015d8d293
-local-runs/academic-all-300s/S0-without-balance/S0-without-balance.dat,S0-without-balance,4,3,0.3,95f1fb7e7a9bdf9838a4c2b2e5b13d659c25ac759063e9966c9850276a985c83
-local-runs/academic-all-300s/S1-with-balance/S1-with-balance.dat,S1-with-balance,6,3,0.3,702184ec64268fc99ea0fbbe02cfd16e47c0c83ac8aff326856e8f970faf64ee
-local-runs/academic-all-300s/S1-without-balance/S1-without-balance.dat,S1-without-balance,6,3,0.3,caf15b29e5a273249be1c3313ad081a319f3d556fb174371528561eca15bb9e7
-local-runs/academic-all-300s/S2-with-balance/S2-with-balance.dat,S2-with-balance,8,3,0.3,42ac75f6cc719ae6fe9e59e60adb5b3ff85e14369a945b2746d718885eeaa675
-local-runs/academic-all-300s/S2-without-balance/S2-without-balance.dat,S2-without-balance,8,3,0.3,46048d5aa21a7aa18ff37361a8ca1d1875dad4d22f2c0f378db5657c243ddb56
-local-runs/academic-all-300s/S3-with-balance/S3-with-balance.dat,S3-with-balance,4,3,0.3,9d4282e6d81c5edc3e52054b24368b3c98fa975d5cf2e8ca3658cdc48fca76b3
-local-runs/academic-all-300s/S3-without-balance/S3-without-balance.dat,S3-without-balance,4,3,0.3,e01e4056cdbf83fae51c69de3e8fb2bd29d0e93bd53e9ac4a5a4050f5f685c3c
-local-runs/academic-all-300s/S4-with-balance/S4-with-balance.dat,S4-with-balance,4,3,0.3,83595ea60adf3bd81a1e675c9a9864ac2ce79efd2929f0c3c440aec5f3413bdf
-local-runs/academic-all-300s/S4-without-balance/S4-without-balance.dat,S4-without-balance,4,3,0.3,ff2c2e56d4a177a53a983c1412387c8e22ae2bf5c674ae6d888f338ef3eacf45
-local-runs/academic-all-300s/S5-with-balance/S5-with-balance.dat,S5-with-balance,6,3,0.3,134e2ca45ee53010746d3f8bbdb85d3f25755ae4c90f3f44cd0017a4e4c55b90
-local-runs/academic-all-300s/S5-without-balance/S5-without-balance.dat,S5-without-balance,6,3,0.3,e75f1d8772ec43bb667233b91513130fc7e793580620914c7aae8a4210deee34
-local-runs/academic-cutoff-120s/N128000/N128000.dat,N128000,128000,3,0.3,974a522a051dfae832b9588716b1365fc21e878bbd078ad99e004bccdfc0be45
-local-runs/academic-cutoff-120s/N256000/N256000.dat,N256000,256000,3,0.3,2b3cee372f90af127352318eed5b379b2914a86f44b8001e341bb5bb5f64dfbe
-local-runs/academic-time-extension/N064000/N064000.dat,N064000,64000,3,0.3,c5a4080fc6d13bd8e1150c7f601fbed11eeda95cd5f46b3573a0ec776ed697e6
-local-runs/academic-times/N000334/N000334.dat,N000334,334,3,0.3,6d922bceb2a48f3ed8fdfcc7e04e1c6acf6e359439afc26397113dfd4862d138
-local-runs/academic-times/N002000/N002000.dat,N002000,2000,3,0.3,e36702c27ac76cc2162f5a915afc84c44e05bec744fab6272b2143db56ed306c
-local-runs/academic-times/N008000/N008000.dat,N008000,8000,3,0.3,4faeb031a81839c08bedbaefdad9baa56cd0049244367259e056a72a5a55a7fd
-local-runs/academic-times/N016000/N016000.dat,N016000,16000,3,0.3,e591c7fed0339a14fd66ea95fe3317c035d278be3637aa068e0e22e9b79f588e
-local-runs/academic-times/N032000/N032000.dat,N032000,32000,3,0.3,0392d1d347a4f941d9423ac0f0f2125c8449dea5a7d0d6cc605b53b681508a9f
-local-runs/academic-times/N064000/N064000.dat,N064000,64000,3,0.3,c5a4080fc6d13bd8e1150c7f601fbed11eeda95cd5f46b3573a0ec776ed697e6
-local-runs/scaling/N0004/N0004.dat,N0004,4,3,0.3,99183c3558ac7ba1c55b99a9e8e2a71f95178ce2dfbfe8f53a072821fb4eec58
-local-runs/scaling/N0032/N0032.dat,N0032,32,3,0.3,43b252ac69779609212e4fc7eae77e466ece896b714efd9bd612af05677f599e
-local-runs/scaling/N0128/N0128.dat,N0128,128,3,0.3,4994e41b2ba62e0cad7b95632e796fc9b5de09c4259b244f227717d583a4c8db
-local-runs/scaling/N0256/N0256.dat,N0256,256,3,0.3,97dfbae2a39874b0deb226652c46e21366ce3531599cf2f7677c0c59614555a0
-local-runs/scaling/N0333/N0333.dat,N0333,333,3,0.3,0207f4d4036f2181cff6b0df738ba310e7d09736e403b071c8d7c8eb502763e7
-local-runs/scaling/N0334/N0334.dat,N0334,334,3,0.3,45f0d511929587c88100269c1b99b1982a58f2f8816f2593ae7188f70f7a5dc1
-local-runs/scaling-200-generations/N0334/N0334.dat,N0334,334,3,0.3,45f0d511929587c88100269c1b99b1982a58f2f8816f2593ae7188f70f7a5dc1
-local-runs/scaling-check/N0333/N0333.dat,N0333,333,3,0.3,0207f4d4036f2181cff6b0df738ba310e7d09736e403b071c8d7c8eb502763e7
-local-runs/scaling-check/N0334/N0334.dat,N0334,334,3,0.3,45f0d511929587c88100269c1b99b1982a58f2f8816f2593ae7188f70f7a5dc1
-local-runs/variation-manifeste/Neuf.dat,Neuf,9,3,0.3,aa65b474082075372ede279a22756d3323911d8cbbfe97d3d40bba9abae2de4a
-outputs/balanced-200gen/S10/S10.dat,S10,16000,3,0.3,889f6ee2936f75cf5ea7571e56c967ac84bcb267a5246becdf70b95583879ae7
-outputs/balanced-200gen/S11/S11.dat,S11,32000,3,0.3,121ec62b2e7a051b4a76e054f098ce7c77561bc72e9793e98c635a6e758f78b5
-outputs/balanced-200gen/S12/S12.dat,S12,64000,3,0.3,656b1ded6f3eff69834e96d241fb0f2494d30eb4da4adedfcb4113c452f62815
-outputs/balanced-200gen/S13/S13.dat,S13,128000,3,0.3,0d78deb100c07c53ee5e13e421be167e7d5d4ea0ac27c8c6a8a246d8700b460a
-outputs/balanced-200gen/S14/S14.dat,S14,256000,3,0.3,2c790d7f05e12098b8005ffd58bbf061ba8b5ff5bc832a4b67dc1dea0233fdfd
-outputs/balanced-200gen/S15/S15.dat,S15,512000,3,0.3,8b0f5c0878a973b743adb856a485e0b805eac46a81ed943e53ece54ea41a49dc
-outputs/balanced-200gen/S6/S6.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/balanced-200gen/S7/S7.dat,S7,2000,3,0.3,b1669fa7de896de904fea52dfc9873c3915ed7e7016de17402355bc2a5fb4c68
-outputs/balanced-200gen/S8/S8.dat,S8,4000,3,0.3,ac5198bc94ab96b97f1529b04c0bed166725d20eb22d108a90ea8568ff0afae6
-outputs/balanced-200gen/S9/S9.dat,S9,8000,3,0.3,b81d533e7ba84c1ae8ace3373762945645a81774bd12753ca6ebef5602ac48a1
-outputs/balanced-900s/S10/S10.dat,S10,16000,3,0.3,889f6ee2936f75cf5ea7571e56c967ac84bcb267a5246becdf70b95583879ae7
-outputs/balanced-900s/S11/S11.dat,S11,32000,3,0.3,121ec62b2e7a051b4a76e054f098ce7c77561bc72e9793e98c635a6e758f78b5
-outputs/balanced-900s/S12/S12.dat,S12,64000,3,0.3,656b1ded6f3eff69834e96d241fb0f2494d30eb4da4adedfcb4113c452f62815
-outputs/balanced-900s/S13/S13.dat,S13,128000,3,0.3,0d78deb100c07c53ee5e13e421be167e7d5d4ea0ac27c8c6a8a246d8700b460a
-outputs/balanced-900s/S14/S14.dat,S14,256000,3,0.3,2c790d7f05e12098b8005ffd58bbf061ba8b5ff5bc832a4b67dc1dea0233fdfd
-outputs/balanced-900s/S15/S15.dat,S15,512000,3,0.3,8b0f5c0878a973b743adb856a485e0b805eac46a81ed943e53ece54ea41a49dc
-outputs/balanced-900s/S6/S6.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/balanced-900s/S7/S7.dat,S7,2000,3,0.3,b1669fa7de896de904fea52dfc9873c3915ed7e7016de17402355bc2a5fb4c68
-outputs/balanced-900s/S8/S8.dat,S8,4000,3,0.3,ac5198bc94ab96b97f1529b04c0bed166725d20eb22d108a90ea8568ff0afae6
-outputs/balanced-900s/S9/S9.dat,S9,8000,3,0.3,b81d533e7ba84c1ae8ace3373762945645a81774bd12753ca6ebef5602ac48a1
-outputs/ga-population-sweep/S12/S12.dat,S12,64000,3,0.3,656b1ded6f3eff69834e96d241fb0f2494d30eb4da4adedfcb4113c452f62815
-outputs/ga-population-sweep/S6/S6.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/ga-population-sweep/S9/S9.dat,S9,8000,3,0.3,b81d533e7ba84c1ae8ace3373762945645a81774bd12753ca6ebef5602ac48a1
-outputs/ga-timing-reruns/20261210-201802/1-stress-1000/manifest.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/ga-timing-reruns/20261210-201802/1-stress-4/manifest.dat,S0,4,3,0.3,24c13560f902094a3f97fdfea34f2e212899462fbc09eff380a9539ee8036be1
-outputs/ga-timing-reruns/20261210-201802/2-stress-1000/manifest.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/ga-timing-reruns/20261210-201802/2-stress-4/manifest.dat,S0,4,3,0.3,24c13560f902094a3f97fdfea34f2e212899462fbc09eff380a9539ee8036be1
-outputs/ga-timing-reruns/20261210-201802/3-stress-1000/manifest.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/ga-timing-reruns/20261210-201802/3-stress-4/manifest.dat,S0,4,3,0.3,24c13560f902094a3f97fdfea34f2e212899462fbc09eff380a9539ee8036be1
-outputs/minimum-load-sweep/minimum-00/S10/S10.dat,S10,16000,3,0,da0e62dad3039e36a18be565d4604282ca0f6694625f6fa5ca7d070931d34d07
-outputs/minimum-load-sweep/minimum-00/S11/S11.dat,S11,32000,3,0,000f45d00444a2190bbd7ef1056191fcf43b22199c320c807b1d6dd8058df065
-outputs/minimum-load-sweep/minimum-00/S12/S12.dat,S12,64000,3,0,f627b354cb1be9ec06c89a1a97a4421965589489edc9d93c63db96a80aa880d6
-outputs/minimum-load-sweep/minimum-00/S6/S6.dat,S6,1000,3,0,6748f5206a2a5bfc4a0739686e060a6dca46a7765ca68ff4eaed8d35e93471c9
-outputs/minimum-load-sweep/minimum-00/S7/S7.dat,S7,2000,3,0,e7f105dab6aff8da147b55103074e55ada030158e1433aa7c0af07a18942dac5
-outputs/minimum-load-sweep/minimum-00/S8/S8.dat,S8,4000,3,0,d20f30662b46d6a337009bcab6e23a5f716b21fbf5d26b780e97e2e1ae3a46a6
-outputs/minimum-load-sweep/minimum-00/S9/S9.dat,S9,8000,3,0,86d10a43b834df2b76c6713c81a719cce645c4eb91bf6d1e8d4ff4dcbab809e7
-outputs/minimum-load-sweep/minimum-15/S10/S10.dat,S10,16000,3,0.15,8ba2e08f9e222c7bb6cb2ab48ba14a890032d7f222c119830be0136c3c85bfbe
-outputs/minimum-load-sweep/minimum-15/S11/S11.dat,S11,32000,3,0.15,b0b390c3f85bc20ca75334db79d45becf17401309b4fb222a9f033e517350022
-outputs/minimum-load-sweep/minimum-15/S12/S12.dat,S12,64000,3,0.15,9405866c45f87837661d0c216085b35d8a1d0b3675ad53814b36fc86140bbb75
-outputs/minimum-load-sweep/minimum-15/S6/S6.dat,S6,1000,3,0.15,0b2df6b3ef7f0005e717294a9896de0b8accbe67959877a02ad7e365bc7cd396
-outputs/minimum-load-sweep/minimum-15/S7/S7.dat,S7,2000,3,0.15,6279b7f21acc35b42b3b99c97a0d4a7fcd99caefcfd418eeefc1ff2738a19149
-outputs/minimum-load-sweep/minimum-15/S8/S8.dat,S8,4000,3,0.15,99abe3eaa24b330fd7ad8cd35f819eea169f20bcc2430ced9938458fb5cdd3ba
-outputs/minimum-load-sweep/minimum-15/S9/S9.dat,S9,8000,3,0.15,ce28c88e563875c2364190a138cee40064d68b512dcd2c5de1e2b8550bf74c8e
-outputs/minimum-load-sweep/minimum-30/S10/S10.dat,S10,16000,3,0.3,889f6ee2936f75cf5ea7571e56c967ac84bcb267a5246becdf70b95583879ae7
-outputs/minimum-load-sweep/minimum-30/S11/S11.dat,S11,32000,3,0.3,121ec62b2e7a051b4a76e054f098ce7c77561bc72e9793e98c635a6e758f78b5
-outputs/minimum-load-sweep/minimum-30/S12/S12.dat,S12,64000,3,0.3,656b1ded6f3eff69834e96d241fb0f2494d30eb4da4adedfcb4113c452f62815
-outputs/minimum-load-sweep/minimum-30/S6/S6.dat,S6,1000,3,0.3,211495e69ff4ff1bf474fdb7cd40359d3ec650380005578ac804ab42b4b31a2d
-outputs/minimum-load-sweep/minimum-30/S7/S7.dat,S7,2000,3,0.3,b1669fa7de896de904fea52dfc9873c3915ed7e7016de17402355bc2a5fb4c68
-outputs/minimum-load-sweep/minimum-30/S8/S8.dat,S8,4000,3,0.3,ac5198bc94ab96b97f1529b04c0bed166725d20eb22d108a90ea8568ff0afae6
-outputs/minimum-load-sweep/minimum-30/S9/S9.dat,S9,8000,3,0.3,b81d533e7ba84c1ae8ace3373762945645a81774bd12753ca6ebef5602ac48a1
-outputs/minimum-load-sweep/minimum-45/S10/S10.dat,S10,16000,3,0.45,dc99f04ca980c8735ec3895bd6b3facc5e4e87e5e177b8a2ff90eb8dc095a30f
-outputs/minimum-load-sweep/minimum-45/S11/S11.dat,S11,32000,3,0.45,466dbc6f8d67d09b222fda99f41e93749ccb4b3093c31f3f72077d5c07a69a84
-outputs/minimum-load-sweep/minimum-45/S12/S12.dat,S12,64000,3,0.45,90fa8af99b608d263293496cb397505e6553fa78360b71dd3d5d1a3fc05fb390
-outputs/minimum-load-sweep/minimum-45/S6/S6.dat,S6,1000,3,0.45,700b469f75a979f14758675d1f58fecff366c8242a318e3e7deb993da44e4846
-outputs/minimum-load-sweep/minimum-45/S7/S7.dat,S7,2000,3,0.45,e4ac0e8593c53975ce63bde01335ef9ae7350feabe7c5a1e3e85604e95f3dd09
-outputs/minimum-load-sweep/minimum-45/S8/S8.dat,S8,4000,3,0.45,2f3e824544bcc028bcbc21b4b355b94a662d651e20eb42a69b9586313a61cdd7
-outputs/minimum-load-sweep/minimum-45/S9/S9.dat,S9,8000,3,0.45,d299cd8ab84221c6dd9311cd1bcebae143ba1234fcfb72a5d975d6fb2d27337b
-provenance/upstream-00a33c5/S0.dat,S0,4,3,0.3,c7b012ef3559b0b8b4c078ec4902e2b3a55660bca8485636cc0d67172e8a00f4
-provenance/upstream-00a33c5/S1.dat,S1,4,3,0.3,fce63e5dff851cf580d6e48d9b26768f182fb3679d294285c4c4307f02a05c52
-provenance/upstream-00a33c5/S2.dat,S2,4,3,0.3,26438eea63121d9673345ae9e3beae26a5eed20d3b3f327d5c93aeff1c44aa64
-provenance/upstream-00a33c5/S3.dat,S3,4,3,0.3,77ed0d845f138974458e60969dff631e6815a1bb81021885d92bf9570800d2f1
-provenance/upstream-00a33c5/S4.dat,S4,4,3,0.3,d66c797b71dfdf02959a6bf873b7b9d7b9fb97304661070204a1f2f22c2c27d2
-provenance/upstream-00a33c5/S5.dat,S5,4,3,0.45,bcc2f1c2ec9e9b3a0e050c6732bfd2d34d821505c977a8013a46ca5bd88f84be
-provenance/upstream-00a33c5/S6.dat,S6,4,3,0.3,20d8f69d8d19d0280af05343bac6e333b7f1822daa7734b7aeb748585a6c6287
+purpose,case,cargoes,minimum_pct,manifest
+scale test,S10,16000,30,outputs/balanced-200gen/S10/S10.dat
+scale test,S11,32000,30,outputs/balanced-200gen/S11/S11.dat
+scale test,S12,64000,30,outputs/balanced-200gen/S12/S12.dat
+scale test,S13,128000,30,outputs/balanced-200gen/S13/S13.dat
+scale test,S14,256000,30,outputs/balanced-200gen/S14/S14.dat
+scale test,S15,512000,30,outputs/balanced-200gen/S15/S15.dat
+scale test,S6,1000,30,outputs/balanced-200gen/S6/S6.dat
+scale test,S7,2000,30,outputs/balanced-200gen/S7/S7.dat
+scale test,S8,4000,30,outputs/balanced-200gen/S8/S8.dat
+scale test,S9,8000,30,outputs/balanced-200gen/S9/S9.dat
+minimum-load variation,S10,16000,0,outputs/minimum-load-sweep/minimum-00/S10/S10.dat
+minimum-load variation,S11,32000,0,outputs/minimum-load-sweep/minimum-00/S11/S11.dat
+minimum-load variation,S12,64000,0,outputs/minimum-load-sweep/minimum-00/S12/S12.dat
+minimum-load variation,S6,1000,0,outputs/minimum-load-sweep/minimum-00/S6/S6.dat
+minimum-load variation,S7,2000,0,outputs/minimum-load-sweep/minimum-00/S7/S7.dat
+minimum-load variation,S8,4000,0,outputs/minimum-load-sweep/minimum-00/S8/S8.dat
+minimum-load variation,S9,8000,0,outputs/minimum-load-sweep/minimum-00/S9/S9.dat
+minimum-load variation,S10,16000,15,outputs/minimum-load-sweep/minimum-15/S10/S10.dat
+minimum-load variation,S11,32000,15,outputs/minimum-load-sweep/minimum-15/S11/S11.dat
+minimum-load variation,S12,64000,15,outputs/minimum-load-sweep/minimum-15/S12/S12.dat
+minimum-load variation,S6,1000,15,outputs/minimum-load-sweep/minimum-15/S6/S6.dat
+minimum-load variation,S7,2000,15,outputs/minimum-load-sweep/minimum-15/S7/S7.dat
+minimum-load variation,S8,4000,15,outputs/minimum-load-sweep/minimum-15/S8/S8.dat
+minimum-load variation,S9,8000,15,outputs/minimum-load-sweep/minimum-15/S9/S9.dat
+minimum-load variation,S10,16000,30,outputs/minimum-load-sweep/minimum-30/S10/S10.dat
+minimum-load variation,S11,32000,30,outputs/minimum-load-sweep/minimum-30/S11/S11.dat
+minimum-load variation,S12,64000,30,outputs/minimum-load-sweep/minimum-30/S12/S12.dat
+minimum-load variation,S6,1000,30,outputs/minimum-load-sweep/minimum-30/S6/S6.dat
+minimum-load variation,S7,2000,30,outputs/minimum-load-sweep/minimum-30/S7/S7.dat
+minimum-load variation,S8,4000,30,outputs/minimum-load-sweep/minimum-30/S8/S8.dat
+minimum-load variation,S9,8000,30,outputs/minimum-load-sweep/minimum-30/S9/S9.dat
+minimum-load variation,S10,16000,45,outputs/minimum-load-sweep/minimum-45/S10/S10.dat
+minimum-load variation,S11,32000,45,outputs/minimum-load-sweep/minimum-45/S11/S11.dat
+minimum-load variation,S12,64000,45,outputs/minimum-load-sweep/minimum-45/S12/S12.dat
+minimum-load variation,S6,1000,45,outputs/minimum-load-sweep/minimum-45/S6/S6.dat
+minimum-load variation,S7,2000,45,outputs/minimum-load-sweep/minimum-45/S7/S7.dat
+minimum-load variation,S8,4000,45,outputs/minimum-load-sweep/minimum-45/S8/S8.dat
+minimum-load variation,S9,8000,45,outputs/minimum-load-sweep/minimum-45/S9/S9.dat
+feasibility boundary,Neuf,9,30,outputs/nine-cargo/Neuf.dat

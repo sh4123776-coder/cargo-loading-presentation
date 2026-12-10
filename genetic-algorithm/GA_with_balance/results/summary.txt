@@ -1,8 +1,0 @@
-GENETIC ALGORITHM WITH BALANCE
-==============================
-
-Best profit: 11899.3517 $
-CPLEX optimal profit: 11900.0000 $
-Difference: 0.6483 $
-CPU time: 7.781250 seconds
-Feasible: True

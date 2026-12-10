@@ -1,37 +1,48 @@
-# Cargo loading presentation and benchmark archive
+# Cargo loading experiments · My contribution
 
-Start with the [slide index](slide-index.csv), the [exact OPL instance inventory](instances.csv) or the [team presentation](outputs/Fret%20a%C3%A9rien%20-%20Pr%C3%A9sentation%20%C3%A9quipe.pptx). The archive also includes the HTML presentation, the nine-slide Canva source excerpt and the comparison dashboards. [Canva sections 4 and 5](https://www.canva.com/d/vuhp8wvHkylQqSe).
+This repository accompanies my section on varying the data and comparing CPLEX with a genetic algorithm (GA) as the cargo manifest grows. The [team repository](https://github.com/elve011/genetic-algorithm/tree/00a33c5b66376a570f5da364037f1a78c46811a2) contains the original four-cargo case, the team's scenario datasets, and the original balanced GA.
 
-## Datasets and instances in the presentation
+## Why I changed the GA for the scale tests
 
-| Slides | Series | Instances and changes | Inputs and evidence |
-|---|---|---|---|
-| 3–27 | S0, baseline | Four cargoes, three holds, 68 t offered, 34 t of hold weight capacity, 30% per-cargo minimum and equal weight utilization across holds. Includes the optimal loading plan, alternate optimal plan, sensitivity results and the original GA's baseline and timed replay. | [OPL manifests](genetic-algorithm/opl/), [baseline solver log](local-runs/cplex/S0-with-balance.log), [original GA outputs](genetic-algorithm/GA_with_balance/results/), [timed replay](outputs/S0-timed-replay/) |
-| 29–30 | Team variants | S1 adds two cargoes (six total), S2 adds two more (eight total). Neuf adds C1's 18 t as a ninth cargo and is infeasible. S3 and S4 change all hold weight and volume limits by +20% and −20% respectively on the four-cargo manifest. S5 uses the six-cargo manifest with changed weight and volume limits. | [Team manifests and CPLEX output](local-runs/academic-all-300s/), [nine-cargo case](local-runs/variation-manifeste/), [GA replays](outputs/balanced-200gen/small-cases/team/) |
-| 31 | Upstream variants, revision 00a33c5 | S1 reduces hold weight, S2 reduces hold volume, S3 reduces offered quantities, S4 increases volume per tonne, S5 raises the minimum to 45%, S6 changes the weight-balance ratio. All start from the four-cargo S0. S1 and S2 fail feasibility. | [Exact inputs, source snapshot and solver logs](provenance/upstream-00a33c5/), [GA replays](outputs/balanced-200gen/small-cases/github/) |
-| 32 and 34 | Balanced scale tests, 30% minimum | S6 through S15 contain 1,000, 2,000, 4,000, 8,000, 16,000, 32,000, 64,000, 128,000, 256,000 and 512,000 cargoes. Each larger manifest preserves earlier cargoes. Weight and volume limits scale with total offered weight. | [Comparison CSV](outputs/balanced-200gen/comparison.csv), [per-case manifests, solutions, logs and figures](outputs/balanced-200gen/) |
-| 33 | Minimum-load sweep | At each of the seven sizes from 1,000 to 64,000 cargoes, test 0%, 15%, 30% and 45% minimum. This gives 28 configurations, including the seven shared 30% baseline cases. | [Sweep inputs and results](outputs/minimum-load-sweep/), [all generation histories](outputs/minimum-load-sweep/Historiques%20-%2028%20essais.zip) |
+I wanted to reach large enough instances to see how CPLEX's runtime grows compared with the time needed by a heuristic to find a feasible loading plan. The original GA uses **100 candidate loading plans per generation** and calls a linear solver repeatedly to create feasible candidates. At large sizes that combines a large search workload with a dense constraint matrix. In a trial on 8,000 cargoes, one call to generate a single feasible plan took about **8.04 seconds**. I reduced the scale-test population to **8 plans** and kept **200 generations**.
 
-S-numbers are local to their series. For example, upstream S6 has four cargoes and changes the balance ratio. Scale-test S6 has 1,000 cargoes. The CSV lists paths and SHA-256 digests so repeated files and distinct instances can be identified.
+I also changed how the scale-test GA builds each candidate. It starts with the mandatory cargo quantities, ranks the remaining tonnes using profit and volume, and distributes each cargo among the holds in proportion to hold weight capacity. That enforces balance by construction and avoids the repeated LP solves. This proportional split restricts the loading patterns that the adapted GA explores. CPLEX still solves the full balanced model. The scale-test GA uses tournament selection with three candidates, one elite, 80% crossover, and 20% mutation. The [implementation](src/stress_balanced.py) defaults to eight plans and exposes the population size for the experiment below.
 
-## Algorithms and code
+## Why eight plans were enough for this comparison
 
-| Method | Role | Code |
+I reran **the same adapted GA** with 8, 16 and 32 plans on three balanced manifests. Each setting used the same three seeds (123, 124 and 125), the 30% minimum, and 200 generations. The table shows median CPU seconds and the median profit shortfall from the CPLEX optimum. This test isolates population size within the adapted GA. The 100-plan original GA also uses a different method for creating feasible plans.
+
+| Cargoes | 8 plans CPU (s) | Profit gap | 16 plans CPU (s) | Profit gap | 32 plans CPU (s) | Profit gap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1,000 | 0.25 | 1.660% | 0.52 | 1.541% | 1.09 | 1.541% |
+| 8,000 | 0.56 | 2.169% | 1.56 | 2.166% | 3.31 | 2.149% |
+| 64,000 | 7.27 | 2.264% | 15.67 | 2.256% | 32.39 | 2.253% |
+
+At 64,000 cargoes, 32 plans used about **4.46× the CPU time** of eight plans and reduced the median gap by **0.011 percentage points**. I kept eight plans for the main stress tests because the larger populations yielded small improvements for the extra compute in these trials. The supporting slide was removed from the final presentation. Its [elapsed-time version](outputs/ga-population-sweep/population-slide.png), [summary](outputs/ga-population-sweep/comparison.csv), and [all 27 runs](outputs/ga-population-sweep/runs.csv) are here for review. The CPU measurements in the table cover the Python GA call, including saving its run outputs. The elapsed-time column in the CSV measures the search including initialization.
+
+## Datasets I added and what I used them for
+
+| Experiment | What changed | Where to find the results |
 |---|---|---|
-| IBM ILOG CPLEX via OPL | Continuous linear program for profit maximization. The baseline includes reduced costs, shadow prices and sensitivity ranges. Scale tests use automatic method selection and a 900 s elapsed time limit. CPLEX reaches the limit without a feasible plan on S15. | [OPL formulation](genetic-algorithm/opl/CargoLoading.mod), [benchmark runner](genetic-algorithm/benchmark_academic.py) |
-| Original balanced genetic algorithm | Baseline and small cases. Population 100, 200 generations, seed 42, tournament of three, two elites, crossover 80%, mutation 10%. Feasible candidates are generated using SciPy's HiGHS LP solver. | [Team source](genetic-algorithm/GA_with_balance/), [upstream variant](provenance/upstream-00a33c5/GA_with_balance/), [replay scripts](provenance/slide-build/) |
-| Adapted balanced genetic algorithm | Scale and minimum-load tests. Population 8, 200 generations, seed 123, tournament of three, one elite, crossover 80%, mutation 20%. Uses randomized cargo priorities and proportional allocations to the three holds. | [GA and scale runner](genetic-algorithm/stress_balanced.py), [manifest generator](genetic-algorithm/benchmark_scaling.py), [minimum sweep](genetic-algorithm/benchmark_minimum_load.py) |
-| Independent LP check and bound certificate | HiGHS checks the alternate S0 optimum. The scale benchmark can certify an optimum when a verified allocation attains the relaxed profit upper bound. S15's reported GA gap uses this independent optimum. | [Independent LP](genetic-algorithm/benchmark_scaling.py), [upper bound and feasible allocation](genetic-algorithm/benchmark_academic.py), [S15 evidence](outputs/balanced-200gen/S15/) |
+| Nine-cargo feasibility check | I added one 18 t cargo to the team's eight-cargo manifest while keeping the original aircraft and 30% rule. The minimum then required 39 t for 34 t of capacity. | [Generated instance and CPLEX log](outputs/nine-cargo/) |
+| Scale tests | I generated ten synthetic manifests, **S6–S15**, with 1,000, 2,000, 4,000, 8,000, 16,000, 32,000, 64,000, 128,000, 256,000 and 512,000 cargoes. The generator uses seed 20261208, keeps earlier cargoes when going up a size, and scales weight and volume limits with offered tonnage. Balance and the 30% minimum were enforced throughout. | [S6–S15 results, manifests, logs, allocations and generation histories](outputs/balanced-200gen/) |
+| Minimum-load sweep | On the seven synthetic manifests from 1,000 to 64,000 cargoes, I varied the minimum to 0%, 15%, 30% and 45%. All four settings at a given size use the same cargoes and aircraft limits. | [28 configurations and recorded results](outputs/minimum-load-sweep/comparison.csv) |
+| Population sweep and original GA checks | I reused the generated manifests to measure the effect of doubling the adapted population and to check the dense original GA's practical limits. The original GA results indicate run status, including unfinished and memory-limited cases. | [Population sweep](outputs/ga-population-sweep/), [original GA check status](outputs/original-ga/comparison.csv), [8,000-cargo single-plan probe](outputs/original-ga/capacity-probes/8000-30/probe.json) |
 
-The original S0 timing cited in the presentation is CPU time. The instrumented baseline replay and the scale comparison use elapsed time. Check the column names and run provenance before combining times.
+[Instances CSV](instances.csv) gives the exact paths and minimum settings. The stress-test S6 refers to 1,000 synthetic cargoes. The team's upstream scenario called S6 is a separate four-cargo case.
 
-## Additional project files
+The [main CPLEX versus GA table](outputs/balanced-200gen/comparison.csv) reports **elapsed seconds** for both methods. At 256,000 cargoes, CPLEX proved optimality in **535.44 s** and the adapted GA finished in **29.16 s**, **2.27%** below the optimum. At 512,000 cargoes, CPLEX reached its 900 s limit without a feasible plan. The adapted GA finished in **61.26 s** with a **2.27%** gap to an optimum certified independently by matching a verified feasible allocation to a relaxed upper bound. The [S15 evidence](outputs/balanced-200gen/S15/) includes that allocation and the solver log. The profit gap is 100 × (reference optimum − GA profit) / reference optimum. The [interactive charts](outputs/Comparaison%20-%2010%20stress%20tests.html) can be downloaded and opened in a browser.
 
-- [Assignment and source presentations](references/) contain the original PDF, the team's starting PowerPoint and the HTML design reference.
-- [Slide authoring and provenance](provenance/) contains available build and replay scripts, the frozen upstream scenarios, and screenshot and illustration assets. The PowerPoint files preserve the exact embedded assets used in the slides. Build scripts are archived Windows working scripts and may refer to the original workspace or temporary paths. They are not a portable one-command slide build.
-- [Original GA scale reruns](outputs/original-ga/) preserve completed, pending and memory-limited scenarios as of the archive snapshot.
-- [Population sweep](outputs/ga-population-sweep/) preserves the 8-, 16- and 32-plan experiment and per-generation data from the comparison later removed from the final deck.
-- [Historical benchmarks](local-runs/) and [timing reruns](outputs/ga-timing-reruns/) include earlier scaling and license checks, with the original settings and results.
-- To run the code, use Python with NumPy, SciPy, pandas and matplotlib. The OPL runs require a separate IBM ILOG CPLEX Optimization Studio installation. Windows PowerPoint authoring scripts additionally use PowerPoint and pywin32.
+## Run the experiments
 
-Primary upstream code: [elve011/genetic-algorithm](https://github.com/elve011/genetic-algorithm). The archive contains the project revisions and local changes used during the work.
+From the repository root, install the [Python dependencies](requirements.txt). Install CPLEX Optimization Studio separately for new CPLEX runs. Set OPLRUN to the path of oplrun if it is outside PATH. The GA population sweep uses the archived CPLEX optima and runs without CPLEX.
+
+```text
+python -m pip install -r requirements.txt
+python src/generate_datasets.py recreated
+python src/benchmark_population.py
+```
+
+The [generator](src/generate_datasets.py) writes the synthetic stress manifests and their minimum-load variants. The nine-cargo manifest is the direct edit described above and is supplied as an OPL file. The generator uses the baseline aircraft dimensions and offered total as scaling constants.
+
+[src/stress_balanced.py](src/stress_balanced.py) runs or resumes the main series using the [OPL model](src/opl/CargoLoading.mod). Completed runs are read from the archive, so use a separate working copy without the archived run folders for a fresh campaign. [src/benchmark_minimum_load.py](src/benchmark_minimum_load.py) uses the completed 30% scale evidence and generates or loads the other minimum-load results. The published outputs include the timing replay used for the 30% curves.

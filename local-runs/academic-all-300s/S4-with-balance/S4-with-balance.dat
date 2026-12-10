@@ -1,9 +1,0 @@
-dataset = "S4-with-balance";
-numberOfCompartments = 3;
-numberOfCargoes = 4;
-minimumFraction = 0.3;
-weightCapacity = [8, 12.8, 6.4];
-volumeCapacity = [5440, 6960, 4240];
-available = [18, 15, 23, 12];
-volumePerTonne = [480, 650, 580, 390];
-profit = [310, 380, 350, 285];

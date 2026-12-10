@@ -1,2 +1,0 @@
-cargoes,variables,constraints,limit_s,upper_bound,reference_exact,reference_wall_s,cplex_method,cplex_status,cplex_status_code,cplex_profit,cplex_solver_wall_s,cplex_process_wall_s,cplex_gap_pct
-64000,192000,128006,120,186487681.6000002,True,0.009971900028176606,automatic,Optimal,1,186487681.6,46.259,50.27603849998559,1.1186597148080314e-13
