@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Status,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S5,S5 - Minimum transport raised to 45%,4,Feasible,11529.44065779697,True,5.4375,5.467803900006402,100,0,100.0

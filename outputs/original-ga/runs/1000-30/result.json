@@ -1,0 +1,11 @@
+{
+  "cargoes": 1000,
+  "minimum_pct": 30,
+  "generations": 200,
+  "population": 100,
+  "seed": 42,
+  "profit": 2767082.183210359,
+  "elapsed_s": 243.613483000001,
+  "cpu_s": 240.5,
+  "manifest": "C:\\Users\\ts\\Documents\\study\\cplex\\outputs\\balanced-200gen\\S6\\S6.dat"
+}

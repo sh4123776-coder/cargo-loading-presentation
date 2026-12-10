@@ -1,0 +1,8 @@
+Dataset,CPLEX Status,CPLEX Profit,CPLEX CPU Time
+S0,Feasible,11900,0.046875
+S1,Infeasible,,0.03125
+S2,Infeasible,,0.015625
+S3,Feasible,9685,0.03125
+S4,Feasible,9601.67,0.0625
+S5,Feasible,11529.50,0.078125
+S6,Feasible,9713,0.03125

@@ -1,0 +1,40 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S8
+Description: S8
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 4000)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 11009994.5954 $
+Average initial profit: 10987958.7537 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 11009994.5954 $ | Average: 10995947.1887 $ | Feasible: 100
+Generation  20/200 | Best: 11012194.0575 $ | Average: 11011293.5276 $ | Feasible: 100
+Generation  40/200 | Best: 11013540.1480 $ | Average: 11012993.4350 $ | Feasible: 100
+Generation  60/200 | Best: 11013928.5936 $ | Average: 11013437.0744 $ | Feasible: 100
+Generation  80/200 | Best: 11015388.9014 $ | Average: 11014615.5347 $ | Feasible: 100
+Generation 100/200 | Best: 11015889.7754 $ | Average: 11015443.8370 $ | Feasible: 100
+Generation 120/200 | Best: 11018256.8180 $ | Average: 11017452.3626 $ | Feasible: 100

@@ -1,0 +1,122 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S3
+Description: S3 - Increased Capacities
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 4)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 13859.7269 $
+Average initial profit: 12971.0784 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 13859.7269 $ | Average: 13379.1502 $ | Feasible: 100
+Generation  20/200 | Best: 13997.1755 $ | Average: 13961.1825 $ | Feasible: 100
+Generation  40/200 | Best: 14022.0215 $ | Average: 14010.8518 $ | Feasible: 100
+Generation  60/200 | Best: 14090.2836 $ | Average: 14079.5051 $ | Feasible: 100
+Generation  80/200 | Best: 14163.1945 $ | Average: 14137.5385 $ | Feasible: 100
+Generation 100/200 | Best: 14172.3744 $ | Average: 14156.3268 $ | Feasible: 100
+Generation 120/200 | Best: 14187.3604 $ | Average: 14178.7035 $ | Feasible: 100
+Generation 140/200 | Best: 14200.4335 $ | Average: 14181.1647 $ | Feasible: 100
+Generation 160/200 | Best: 14200.4335 $ | Average: 14183.7956 $ | Feasible: 100
+Generation 180/200 | Best: 14203.5930 $ | Average: 14193.7949 $ | Feasible: 100
+Generation 200/200 | Best: 14216.3669 $ | Average: 14208.7007 $ | Feasible: 100
+
+
+======================================================================
+                  FINAL RESULTS
+======================================================================
+
+Dataset: S3
+
+Best feasible profit: 14216.3669 $
+
+Best feasible chromosome:
+            C1      C2       C3      C4
+Front   1.8457  8.6212   1.2199  0.3070
+Middle  1.3822  0.2027  14.4056  3.1997
+Back    2.8126  5.2597   1.3800  0.1428
+
+Feasibility: True
+
+CPU time: 6.3750 seconds
+Wall time: 6.3528 seconds
+
+
+======================================================================
+             CONSTRAINT VALIDATION
+======================================================================
+
+
+=================================================================
+             CONSTRAINT VALIDATION
+=================================================================
+
+[WEIGHT CONSTRAINTS]
+Compartment 1 | Used: 11.9939 | Capacity: 12.0000 | OK
+Compartment 2 | Used: 19.1902 | Capacity: 19.2000 | OK
+Compartment 3 | Used: 9.5951 | Capacity: 9.6000 | OK
+
+[VOLUME CONSTRAINTS]
+Compartment 1 | Used: 7317.0243 | Capacity: 8160.0000 | OK
+Compartment 2 | Used: 10398.3328 | Capacity: 10440.0000 | OK
+Compartment 3 | Used: 5624.9342 | Capacity: 6360.0000 | OK
+
+[CARGO AVAILABILITY AND MINIMUM]
+Cargo C1 | Used: 6.0404 | Minimum: 5.4000 | Maximum: 18.0000 | OK
+Cargo C2 | Used: 14.0837 | Minimum: 4.5000 | Maximum: 15.0000 | OK
+Cargo C3 | Used: 17.0055 | Minimum: 6.9000 | Maximum: 23.0000 | OK
+Cargo C4 | Used: 3.6496 | Minimum: 3.6000 | Maximum: 12.0000 | OK
+
+[BALANCE CONSTRAINTS]
+Compartment 1 utilization: 99.9489%
+Compartment 2 utilization: 99.9489%
+Compartment 3 utilization: 99.9489%
+
+[FINAL STATUS]
+ALL CONSTRAINTS SATISFIED.
+=================================================================
+
+
+======================================================================
+             POPULATION FEASIBILITY
+======================================================================
+Final population size: 100
+Feasible individuals: 100
+Infeasible individuals: 0
+Feasibility rate: 100.00%
+
+
+======================================================================
+             SAVING EXPERIMENTAL RESULTS
+======================================================================
+
+RESULTS SAVED SUCCESSFULLY
+CSV: results\S3_results.csv
+Best solution and histories saved in: results
+
+
+======================================================================
+             GENETIC ALGORITHM COMPLETED
+======================================================================

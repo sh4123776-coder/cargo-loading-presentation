@@ -1,0 +1,122 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S5
+Description: S5 - Minimum transport raised to 45%
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 4)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 11504.7175 $
+Average initial profit: 11169.0412 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 11504.7175 $ | Average: 11334.2455 $ | Feasible: 100
+Generation  20/200 | Best: 11513.5025 $ | Average: 11507.4010 $ | Feasible: 100
+Generation  40/200 | Best: 11520.6553 $ | Average: 11515.4650 $ | Feasible: 100
+Generation  60/200 | Best: 11525.9649 $ | Average: 11521.5670 $ | Feasible: 100
+Generation  80/200 | Best: 11527.6205 $ | Average: 11525.3387 $ | Feasible: 100
+Generation 100/200 | Best: 11528.4495 $ | Average: 11521.9549 $ | Feasible: 100
+Generation 120/200 | Best: 11528.8920 $ | Average: 11525.4532 $ | Feasible: 100
+Generation 140/200 | Best: 11529.1529 $ | Average: 11520.9882 $ | Feasible: 100
+Generation 160/200 | Best: 11529.3142 $ | Average: 11522.6262 $ | Feasible: 100
+Generation 180/200 | Best: 11529.4087 $ | Average: 11527.3664 $ | Feasible: 100
+Generation 200/200 | Best: 11529.4407 $ | Average: 11527.5699 $ | Feasible: 100
+
+
+======================================================================
+                  FINAL RESULTS
+======================================================================
+
+Dataset: S5
+
+Best feasible profit: 11529.4407 $
+
+Best feasible chromosome:
+            C1      C2      C3      C4
+Front   0.9990  3.2924  2.9576  2.7510
+Middle  6.3100  1.9800  5.5585  2.1515
+Back    0.7912  4.8768  1.8341  0.4979
+
+Feasibility: True
+
+CPU time: 6.6562 seconds
+Wall time: 6.7407 seconds
+
+
+======================================================================
+             CONSTRAINT VALIDATION
+======================================================================
+
+
+=================================================================
+             CONSTRAINT VALIDATION
+=================================================================
+
+[WEIGHT CONSTRAINTS]
+Compartment 1 | Used: 10.0000 | Capacity: 10.0000 | OK
+Compartment 2 | Used: 16.0000 | Capacity: 16.0000 | OK
+Compartment 3 | Used: 8.0000 | Capacity: 8.0000 | OK
+
+[VOLUME CONSTRAINTS]
+Compartment 1 | Used: 5407.8735 | Capacity: 6800.0000 | OK
+Compartment 2 | Used: 8378.8186 | Capacity: 8700.0000 | OK
+Compartment 3 | Used: 4807.6543 | Capacity: 5300.0000 | OK
+
+[CARGO AVAILABILITY AND MINIMUM]
+Cargo C1 | Used: 8.1003 | Minimum: 8.1000 | Maximum: 18.0000 | OK
+Cargo C2 | Used: 10.1492 | Minimum: 6.7500 | Maximum: 15.0000 | OK
+Cargo C3 | Used: 10.3502 | Minimum: 10.3500 | Maximum: 23.0000 | OK
+Cargo C4 | Used: 5.4004 | Minimum: 5.4000 | Maximum: 12.0000 | OK
+
+[BALANCE CONSTRAINTS]
+Compartment 1 utilization: 100.0000%
+Compartment 2 utilization: 100.0000%
+Compartment 3 utilization: 100.0000%
+
+[FINAL STATUS]
+ALL CONSTRAINTS SATISFIED.
+=================================================================
+
+
+======================================================================
+             POPULATION FEASIBILITY
+======================================================================
+Final population size: 100
+Feasible individuals: 100
+Infeasible individuals: 0
+Feasibility rate: 100.00%
+
+
+======================================================================
+             SAVING EXPERIMENTAL RESULTS
+======================================================================
+
+RESULTS SAVED SUCCESSFULLY
+CSV: C:\Users\ts\AppData\Local\Temp\cargo-fr-00a33\GA_with_balance\results\S5_results.csv
+Best solution and histories saved in: C:\Users\ts\AppData\Local\Temp\cargo-fr-00a33\GA_with_balance\results
+
+
+======================================================================
+             GENETIC ALGORITHM COMPLETED
+======================================================================

@@ -1,0 +1,122 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S0
+Description: S0 - Baseline
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 4)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 11584.6703 $
+Average initial profit: 10917.5253 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 11584.6703 $ | Average: 11215.5649 $ | Feasible: 100
+Generation  20/200 | Best: 11693.1458 $ | Average: 11665.2478 $ | Feasible: 100
+Generation  40/200 | Best: 11739.2395 $ | Average: 11719.7279 $ | Feasible: 100
+Generation  60/200 | Best: 11772.6591 $ | Average: 11763.8168 $ | Feasible: 100
+Generation  80/200 | Best: 11823.2035 $ | Average: 11811.1618 $ | Feasible: 100
+Generation 100/200 | Best: 11829.5242 $ | Average: 11816.7384 $ | Feasible: 100
+Generation 120/200 | Best: 11829.5242 $ | Average: 11823.2108 $ | Feasible: 100
+Generation 140/200 | Best: 11848.2861 $ | Average: 11828.3947 $ | Feasible: 100
+Generation 160/200 | Best: 11862.8440 $ | Average: 11845.3877 $ | Feasible: 100
+Generation 180/200 | Best: 11865.0110 $ | Average: 11857.2795 $ | Feasible: 100
+Generation 200/200 | Best: 11876.7570 $ | Average: 11865.5953 $ | Feasible: 100
+
+
+======================================================================
+                  FINAL RESULTS
+======================================================================
+
+Dataset: S0
+
+Best feasible profit: 11876.7570 $
+
+Best feasible chromosome:
+            C1      C2      C3      C4
+Front   0.2745  5.9601  2.6606  1.1036
+Middle  5.1498  2.2848  6.8703  1.6932
+Back    0.1165  6.2415  0.8261  0.8150
+
+Feasibility: True
+
+CPU time: 5.5938 seconds
+Wall time: 5.5567 seconds
+
+
+======================================================================
+             CONSTRAINT VALIDATION
+======================================================================
+
+
+=================================================================
+             CONSTRAINT VALIDATION
+=================================================================
+
+[WEIGHT CONSTRAINTS]
+Compartment 1 | Used: 9.9988 | Capacity: 10.0000 | OK
+Compartment 2 | Used: 15.9981 | Capacity: 16.0000 | OK
+Compartment 3 | Used: 7.9990 | Capacity: 8.0000 | OK
+
+[VOLUME CONSTRAINTS]
+Compartment 1 | Used: 5979.3722 | Capacity: 6800.0000 | OK
+Compartment 2 | Used: 8602.1333 | Capacity: 8700.0000 | OK
+Compartment 3 | Used: 4909.8449 | Capacity: 5300.0000 | OK
+
+[CARGO AVAILABILITY AND MINIMUM]
+Cargo C1 | Used: 5.5408 | Minimum: 5.4000 | Maximum: 18.0000 | OK
+Cargo C2 | Used: 14.4864 | Minimum: 4.5000 | Maximum: 15.0000 | OK
+Cargo C3 | Used: 10.3569 | Minimum: 6.9000 | Maximum: 23.0000 | OK
+Cargo C4 | Used: 3.6117 | Minimum: 3.6000 | Maximum: 12.0000 | OK
+
+[BALANCE CONSTRAINTS]
+Compartment 1 utilization: 99.9879%
+Compartment 2 utilization: 99.9879%
+Compartment 3 utilization: 99.9879%
+
+[FINAL STATUS]
+ALL CONSTRAINTS SATISFIED.
+=================================================================
+
+
+======================================================================
+             POPULATION FEASIBILITY
+======================================================================
+Final population size: 100
+Feasible individuals: 100
+Infeasible individuals: 0
+Feasibility rate: 100.00%
+
+
+======================================================================
+             SAVING EXPERIMENTAL RESULTS
+======================================================================
+
+RESULTS SAVED SUCCESSFULLY
+CSV: C:\Users\ts\AppData\Local\Temp\tmp_nm5hemx\results\S0_results.csv
+Best solution and histories saved in: C:\Users\ts\AppData\Local\Temp\tmp_nm5hemx\results
+
+
+======================================================================
+             GENETIC ALGORITHM COMPLETED
+======================================================================

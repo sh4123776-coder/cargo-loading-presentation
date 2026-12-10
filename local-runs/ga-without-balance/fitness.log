@@ -1,0 +1,35 @@
+==================================================
+FITNESS FUNCTION TEST
+==================================================
+
+Dataset: S0
+Chromosome shape: (3, 4)
+Fitness: -1200000.0
+Feasible: False
+
+Dataset: S1
+Chromosome shape: (3, 6)
+Fitness: -1800000.0
+Feasible: False
+
+Dataset: S2
+Chromosome shape: (3, 8)
+Fitness: -2400000.0
+Feasible: False
+
+Dataset: S3
+Chromosome shape: (3, 4)
+Fitness: -1200000.0
+Feasible: False
+
+Dataset: S4
+Chromosome shape: (3, 4)
+Fitness: -1200000.0
+Feasible: False
+
+Dataset: S5
+Chromosome shape: (3, 6)
+Fitness: -1800000.0
+Feasible: False
+
+All fitness tests completed.

@@ -1,0 +1,7 @@
+Dataset,Dataset_Name,Number_Cargoes,Best_Profit,Feasible,Feasible_Individuals_Final,CPU_Time,Wall_Time,Generations,Solution_File
+S0,S0 - Original,4,11900.000000000004,True,100,7.359375,7.84220220008865,200,results\S0\best_solution.csv
+S1,S1 - 6 Cargoes,6,11971.0,True,100,9.515625,9.769063899992034,200,results\S1\best_solution.csv
+S2,S2 - 8 Cargoes,8,11686.500000000002,True,100,10.171875,10.429378300206736,200,results\S2\best_solution.csv
+S3,S3 - Capacities +20%,4,14280.000000000002,True,100,7.4375,7.664757799822837,200,results\S3\best_solution.csv
+S4,S4 - Capacities -20%,4,9409.0,True,100,7.484375,7.713515399955213,200,results\S4\best_solution.csv
+S5,S5 - Combined Changes,6,13123.000000000002,True,100,8.890625,9.116255299886689,200,results\S5\best_solution.csv

@@ -1,0 +1,48 @@
+
+=======================================================
+GENETIC ALGORITHM: seed-789
+Scaled cargo LP (32 cargoes)
+=======================================================
+
+Initial population created.
+Population size: 32
+Number of cargoes: 32
+Generation   0 | Best fitness: 93479.55 | Best feasible profit: 93479.55 | Feasible: 32
+Generation  10 | Best fitness: 95396.97 | Best feasible profit: 95396.97 | Feasible: 32
+Generation  20 | Best fitness: 96368.54 | Best feasible profit: 96368.54 | Feasible: 32
+Generation  30 | Best fitness: 96749.21 | Best feasible profit: 96749.21 | Feasible: 32
+Generation  40 | Best fitness: 97022.31 | Best feasible profit: 97022.31 | Feasible: 32
+
+Applying local search...
+
+Best feasible solution:
+            C1   C2      C3      C4  ...     C29      C30     C31  C32
+Front   0.0000  0.0  5.2273  7.7296  ...  0.1508   2.5760  2.6471  0.0
+Middle  6.6502  6.0  0.0036  6.2894  ...  6.2330  12.6673  6.6806  5.1
+Back    0.2529  0.0  0.7873  0.9009  ...  0.0227   5.7567  2.6724  0.0
+
+[3 rows x 32 columns]
+
+Best feasible profit:
+97316.56 $
+
+Weight used:
+[ 83.970588 134.352941  67.176471]
+
+Volume used:
+[45999.11661042 72928.89217372 36698.51682593]
+
+Cargo transported:
+[ 6.9031576   6.          6.01819608 14.91991833  5.41707075  8.04106866
+  6.32457947  4.58524608  5.70410225  4.54858315  7.58466054 12.83238171
+ 18.         17.         17.         21.          7.71521576  3.01480154
+ 12.          6.04605402  9.98119386  5.29394033  6.60009958  4.33886805
+  3.63587658  6.6519115   6.93657592  6.9         6.40649826 21.
+ 12.          5.1       ]
+
+Feasible: True
+
+CPU time: 1.0 seconds
+Wall time: 1.0164 seconds
+
+Dataset completed: seed-789

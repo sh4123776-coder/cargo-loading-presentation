@@ -1,0 +1,9 @@
+{
+  "ga_profit": 11177778.2,
+  "ga_elapsed_s": 0.3060046999962651,
+  "first_feasible_s": 0.0006683999963570386,
+  "time_to_best_s": 0.052959000000555534,
+  "improvements": 7,
+  "ga_stop": "200 generations completed",
+  "generations": 200
+}

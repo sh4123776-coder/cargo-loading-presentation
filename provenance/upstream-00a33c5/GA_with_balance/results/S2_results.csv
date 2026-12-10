@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Status,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%),Feasibility Check
+S2,S2 - Reduced volume capacities,4,Infeasible,,False,,,0,0,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

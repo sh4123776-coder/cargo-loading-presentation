@@ -1,0 +1,9 @@
+dataset = "S5-without-balance";
+numberOfCompartments = 3;
+numberOfCargoes = 6;
+minimumFraction = 0.3;
+weightCapacity = [11, 17, 9];
+volumeCapacity = [7500, 9500, 6000];
+available = [18, 15, 23, 12, 10, 14];
+volumePerTonne = [480, 650, 580, 390, 520, 430];
+profit = [310, 380, 350, 285, 400, 330];

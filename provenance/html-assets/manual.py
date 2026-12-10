@@ -1,0 +1,47 @@
+from pathlib import Path
+import json,base64,os
+import pandas as pd
+import matplotlib.pyplot as plt
+from PIL import Image
+p=Path(__file__).parent
+old=json.loads((p/'data.json').read_text())
+R=Path('local-runs/academic-all-300s')
+D=pd.read_csv(R/'comparison.csv')
+def link(url,label):return '<a target="_blank" rel="noopener" href="'+url+'">'+label+'</a>'
+A=link(Path('C:/Users/ts/Downloads/Project1.pdf').as_uri(),'Project 1 assignment')
+B=link((R/'comparison.csv').resolve().as_uri(),'Local benchmark CSV')
+G=link('https://github.com/elve011/genetic-algorithm','GA repository')
+H=link('https://drive.google.com/drive/folders/1bzx5UZVEExDMpohHr9GkNXYxNyt6XVed','Project screenshot archive')
+def tab(cols,rows):
+ return '<table><thead><tr>'+''.join('<th>'+str(c)+'</th>' for c in cols)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+str(c)+'</td>' for c in row)+'</tr>' for row in rows)+'</tbody></table>'
+def pair(a,b):return '<div class="pair"><div>'+a+'</div><div>'+b+'</div></div>'
+def stat(v,l):return '<strong class="stat">'+v+'</strong><p>'+l+'</p>'
+def detail(label,body):return '<details><summary>'+label+'</summary>'+body+'</details>'
+def img(f,cap):
+ u='data:'+Image.open(f).get_format_mimetype()+';base64,'+base64.b64encode(Path(f).read_bytes()).decode()
+ return f'<figure><img alt="{cap}" src="{u}"><figcaption>{cap}</figcaption></figure>'
+def tbl(i):return '<table>'+old[i]['body'].split('<table>',1)[1].split('</table>')[0]+'</table>'
+air='''<svg viewBox="0 0 1000 245" role="img" aria-label="Side view of a cargo aircraft divided into front, middle and back holds"><path fill="#e1ebed" stroke="#32545b" stroke-width="3" d="M44 165 Q54 143 101 124 L150 93 Q175 81 241 82 L748 82 L820 25 L865 20 L840 88 L936 105 Q962 111 942 123 L839 149 Q794 172 710 179 L208 182 Q98 184 55 176 Q36 173 44 165Z"/><path d="M112 123l48-27h38l-10 21z" fill="#375861"/><path d="M438 159l127 73 50-3-65-75z" fill="#b4c9c9" stroke="#32545b" stroke-width="3"/><path d="M795 122l94 19 35-5-67-24z" fill="#afc4c3"/><g stroke="white" stroke-width="3"><rect x="199" y="98" width="170" height="67" rx="6" fill="#176b64"/><rect x="370" y="98" width="252" height="67" rx="6" fill="#275768"/><rect x="623" y="98" width="151" height="67" rx="6" fill="#516f56"/></g><g text-anchor="middle" fill="white" font-family="Segoe UI,sans-serif" font-size="22"><text x="284" y="127">Front · 10 t</text><text x="496" y="127">Middle · 16 t</text><text x="699" y="127">Back · 8 t</text><g font-size="17"><text x="284" y="151">6,800 m³</text><text x="496" y="151">8,700 m³</text><text x="699" y="151">5,300 m³</text></g></g></svg>'''
+S=[]
+def slide(k,h,b,src,n):S.append((k,h,b,src,n))
+slide('1MR Ideas · Project 1','Optimizing aircraft cargo loading','<p class="sub">Academic CPLEX and a genetic algorithm</p>'+air+'<div class="band">68 tonnes offered &nbsp; → &nbsp; 34 tonnes of aircraft capacity</div>',A+' · Team aircraft schematic, not to scale.',old[0]['speech'])
+slide('Aircraft','Three holds, two limits per hold',air+pair(stat('34 t','Total weight capacity'),stat('20,800 m³','Total space capacity')),A+' · Compartment-capacity table. Original team schematic.',old[1]['speech'])
+slide('Cargo manifest','Which shipment should fly?',pair(tab(['Cargo','Available','Space / t','Profit / t'],[['C1','18 t','480 m³','$310'],['C2','15 t','650 m³','$380'],['C3','23 t','580 m³','$350'],['C4','12 t','390 m³','$285']]),'<h3>C1 minimum shipment</h3>'+stat('18 t × 30% = 5.4 t','May be split across front, middle and back.')+'<h3>Optional balance</h3><p>Equal fractions of weight capacity in all three holds.</p>'),A+' · Four-cargo manifest and minimum loading rule.',old[1]['speech'])
+matrix=tab(['Tonnes','C1','C2','C3','C4'],[['Front','x₁₁','x₁₂','x₁₃','x₁₄'],['Middle','x₂₁','<mark>x₂₂</mark>','x₂₃','x₂₄'],['Back','x₃₁','x₃₂','x₃₃','x₃₄']])
+slide('Linear model','Twelve quantities determine the profit',pair(matrix+'<p><mark>x₂₂</mark> = tonnes of C2 in the middle hold.</p><h3>Maximize Σₖ Σⱼ pⱼ xₖⱼ</h3>',tab(['Rule','Equation'],[['Shipment limits','0.30 aⱼ ≤ Σₖ xₖⱼ ≤ aⱼ'],['Weight limit','Σⱼ xₖⱼ ≤ Wₖ'],['Volume limit','Σⱼ vⱼ xₖⱼ ≤ Vₖ'],['Continuous quantities','xₖⱼ ≥ 0'],['Optional balance','L₁/W₁ = L₂/W₂ = L₃/W₃']])+'<p class="mini">a: available tonnes · p: profit/t · v: m³/t<br>L: loaded weight · W, V: hold capacities</p>'),A+' · Team formulation implemented in CargoLoading.mod.',old[2]['speech'])
+slide('Exact method · original instance','CPLEX certifies $11,900',pair('<pre>dvar float+ x[Compartments][Cargoes];<br>maximize sum(j in Cargoes)<br>  profit[j] * shipped[j];</pre>'+tbl(4),img(p/'cplex.jpg','Original CPLEX Studio solution window'))+'<div class="band">CPU clock: 0 s at timer resolution · Benchmark solver wall time: 0.002 s</div>',H+' · Academic CPLEX S0 run without balance · '+B,old[4]['speech'])
+slide('Sensitivity · S0 without balance','What is one extra tonne worth?',pair('<h3>Decision variable · C1 in middle</h3>'+stat('$310–350/t','Objective coefficient range for this basis.')+'<p>Reduced cost: $0/t.</p>','<h3>Constraint · front weight</h3>'+stat('$350/t','Shadow price for one extra tonne.')+'<p>RHS range: 6.90–11.72 t. Current limit: 10 t.</p>')+detail('All 12 variables and 14 constraints',tbl(13)+tbl(14)),'Team academic CPLEX sensitivity output · original instance · one input varied at a time.',old[5]['speech'])
+slide('Heuristic method','How one generation produces the next','<div class="flow">'+''.join('<div><b>'+a+'</b><p>'+b+'</p></div>' for a,b in [('Initialize','Loading matrices'),('Evaluate','Profit and feasibility'),('Select','Tournament parents'),('Recombine','Crossover and mutation'),('Retain','Best feasible plan')])+'</div>'+pair('<h3>Original cases</h3><p>100 plans · 200 generations<br>Random start without balance; LP-generated start with balance.</p>','<h3>Scaled cases</h3><p>8 plans · greedy start · seed 123<br>Stop at 8 stagnant generations, 200 generations or 300 seconds.</p>'),G+' · Python operators and local benchmark configuration.',old[6]['speech'])
+slide('Original instance · balance off','Both methods reach $11,900',pair(img(p/'baseline.png','Team graph · S0 generation history and certified CPLEX optimum.'),tab(['Local result','Profit','Elapsed'],[['CPLEX','$11,900','0.002 s'],['GA','$11,900','4.02 s']])+img(p/'ga.jpg','Archived GA timing screenshot · separate execution.')),B+' · '+H,old[7]['speech'])
+slide('Experimental design','Change the cargo, then change the aircraft',tab(['Experiment','What changes','Comparison'],[['S1–S2','Add shipments with new weights, volumes and profits','Original aircraft'],['S3–S4','Raise or lower weight and space capacities by 20%','Original four cargoes'],['S5','Extra cargoes and revised capacities','Same loading rules'],['12 scaled sizes','32 to 256,000 seeded cargoes; scale both capacities','Smaller manifests are prefixes; balance off']])+'<div class="band">Feasibility illustration · 20.4 t mandatory &gt; 17 t capacity → no feasible plan.</div>',A+' · Team dataset definitions and seeded generator.',old[8]['speech'])
+slide('Results · six assignment datasets','How much does balance change the result?',tbl(9)+'<div class="band">S0 with balance · GA finishes 0.20% below the certified optimum.</div>'+detail('All 12 results and times',tbl(15)+tbl(16)),B+' · ¹ CPLEX obtained the same optimum under both balance settings on all six cases.',old[9]['speech'])
+s=D.iloc[12:];fig,ax=plt.subplots(1,2,figsize=(11,3.2),layout='constrained')
+for a in ax:
+ a.set_xscale('log');a.set_xlabel('Cargoes (log scale)');a.set_xticks([32,334,2000,16000,256000],['32','334','2k','16k','256k']);a.grid(alpha=.2);a.spines[['top','right']].set_visible(False)
+ax[0].plot(s.cargoes,s.cplex_solver_wall_s,'o-',color='#24536d',label='CPLEX');ax[0].plot(s.cargoes,s.ga_wall_s,'s--',color='#147567',label='GA');ax[0].legend();ax[0].set_ylabel('Elapsed seconds')
+ax[1].plot(s.cargoes,s.ga_gap_pct,'s-',color='#147567');ax[1].set_ylabel('GA gap to exact reference (%)')
+fig.savefig(p/'scale2.png',dpi=140);plt.close(fig)
+slide('Results · growing manifests','At 256,000 cargoes the deadline binds',img(p/'scale2.png','Team plots · final CPLEX time marker is a timeout.')+'<div class="band">64,000 cargoes · CPLEX optimal in 45.29 s · GA finishes in 75.64 s at a 2.01% gap.</div>'+detail('All scaled profits and elapsed times',tbl(17)+tbl(18)),B+' · Academic CPLEX and greedy-start GA, without balance.',old[10]['speech'])
+slide('Results · largest instance','The greedy start sets the final GA profit',img(R/'N256000/profit-over-time.png','Team graph · GA checkpoint history and CPLEX solve log.')+'<div class="band">43.15 s to first recorded plan · $731.62M feasible · 1.99% below the $746.46M exact reference</div>',B+' · Exact reference verified by a feasible allocation attaining a relaxed weight bound.',old[11]['speech'])
+slide('Conclusion and references','Choose the method for the decision',pair('<h3>Dispatch before a deadline</h3>'+stat('43 seconds','First recorded feasible GA plan at 256,000 cargoes.')+'<p>CPLEX returned no feasible allocation within five minutes on this run.</p>','<h3>Decide whether to buy capacity</h3>'+stat('$150 net','Gain from one extra front tonne at a hypothetical $200 cost.')+'<p>CPLEX values that tonne at $350 within the S0 sensitivity range.</p>')+'<h3>References</h3><div class="refs">'+A+G+H+B+'</div>','Team benchmarks and sensitivity analysis · purchase cost is illustrative.',old[12]['speech'])
+

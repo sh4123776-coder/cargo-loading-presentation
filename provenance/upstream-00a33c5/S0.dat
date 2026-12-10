@@ -1,0 +1,11 @@
+dataset="S0";
+numberOfCompartments=3;
+numberOfCargoes=4;
+enforceBalance=1;
+minimumFraction=0.3;
+weightCapacity = [10.0,16.0,8.0];
+volumeCapacity = [6800.0,8700.0,5300.0];
+available = [18.0,15.0,23.0,12.0];
+volumePerTonne = [480.0,650.0,580.0,390.0];
+profit = [310.0,380.0,350.0,285.0];
+balanceWeight = [10.0,16.0,8.0];

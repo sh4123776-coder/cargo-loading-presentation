@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+  <name>Cargo Loading</name>
+  <comment>Aircraft cargo loading with and without balance</comment>
+  <projects/>
+  <buildSpec/>
+  <natures>
+    <nature>ilog.odms.ide.core.opl.project.nature</nature>
+  </natures>
+</projectDescription>

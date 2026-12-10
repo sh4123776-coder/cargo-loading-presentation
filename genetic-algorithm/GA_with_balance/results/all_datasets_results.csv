@@ -1,0 +1,7 @@
+Dataset,Description,Number of Cargoes,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S0,S0 - Original Dataset,4,11876.757013882489,True,15.9375,,,,
+S1,S1 - Six Cargoes,6,11971.000000000011,True,15.96875,,,,
+S2,S2 - Eight Cargoes,8,11686.500000000007,True,14.640625,,,,
+S3,S3 - Increased Capacities,4,14216.366893110544,True,15.671875,,,,
+S4,S4 - Reduced Capacities,4,9407.520402919808,True,17.140625,,,,
+S5,S5 - Combined Modifications,6,13119.672255254445,True,16.609375,20.32832459989004,100.0,0.0,100.0

@@ -1,0 +1,10 @@
+dataset = "Neuf";
+numberOfCompartments = 3;
+numberOfCargoes = 9;
+minimumFraction = 0.3;
+weightCapacity = [10, 16, 8];
+volumeCapacity = [6800, 8700, 5300];
+available = [18, 15, 23, 12, 10, 14, 9, 11, 18];
+volumePerTonne = [480, 650, 580, 390, 520, 430, 600, 450, 480];
+profit = [310, 380, 350, 285, 400, 330, 420, 295, 310];
+

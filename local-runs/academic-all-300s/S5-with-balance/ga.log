@@ -1,0 +1,124 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S5
+Description: S5 - Combined Modifications
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 6)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 13045.3685 $
+Average initial profit: 12610.0633 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 13045.3685 $ | Average: 12802.5236 $ | Feasible: 100
+Generation  20/200 | Best: 13070.2681 $ | Average: 13049.9124 $ | Feasible: 100
+Generation  40/200 | Best: 13090.9981 $ | Average: 13081.5138 $ | Feasible: 100
+Generation  60/200 | Best: 13102.4789 $ | Average: 13095.2588 $ | Feasible: 100
+Generation  80/200 | Best: 13105.2334 $ | Average: 13098.8218 $ | Feasible: 100
+Generation 100/200 | Best: 13108.4376 $ | Average: 13100.5392 $ | Feasible: 100
+Generation 120/200 | Best: 13112.3584 $ | Average: 13105.4236 $ | Feasible: 100
+Generation 140/200 | Best: 13117.3594 $ | Average: 13104.5562 $ | Feasible: 100
+Generation 160/200 | Best: 13118.5599 $ | Average: 13108.1489 $ | Feasible: 100
+Generation 180/200 | Best: 13118.5599 $ | Average: 13111.5618 $ | Feasible: 100
+Generation 200/200 | Best: 13119.6723 $ | Average: 13112.5772 $ | Feasible: 100
+
+
+======================================================================
+                  FINAL RESULTS
+======================================================================
+
+Dataset: S5
+
+Best feasible profit: 13119.6723 $
+
+Best feasible chromosome:
+            C1      C2      C3      C4      C5      C6
+Front   0.7767  4.6011  1.5827  1.7868  1.7816  0.4711
+Middle  1.9349  1.5925  2.8896  1.1896  7.1808  2.2126
+Back    2.6922  0.7033  2.4383  0.6456  1.0043  1.5162
+
+Feasibility: True
+
+CPU time: 7.1719 seconds
+Wall time: 7.1678 seconds
+
+
+======================================================================
+             CONSTRAINT VALIDATION
+======================================================================
+
+
+=================================================================
+             CONSTRAINT VALIDATION
+=================================================================
+
+[WEIGHT CONSTRAINTS]
+Compartment 1 | Used: 11.0000 | Capacity: 11.0000 | OK
+Compartment 2 | Used: 17.0000 | Capacity: 17.0000 | OK
+Compartment 3 | Used: 9.0000 | Capacity: 9.0000 | OK
+
+[VOLUME CONSTRAINTS]
+Compartment 1 | Used: 6107.3612 | Capacity: 7500.0000 | OK
+Compartment 2 | Used: 8789.2274 | Capacity: 9500.0000 | OK
+Compartment 3 | Used: 4589.6562 | Capacity: 6000.0000 | OK
+
+[CARGO AVAILABILITY AND MINIMUM]
+Cargo C1 | Used: 5.4037 | Minimum: 5.4000 | Maximum: 18.0000 | OK
+Cargo C2 | Used: 6.8970 | Minimum: 4.5000 | Maximum: 15.0000 | OK
+Cargo C3 | Used: 6.9107 | Minimum: 6.9000 | Maximum: 23.0000 | OK
+Cargo C4 | Used: 3.6219 | Minimum: 3.6000 | Maximum: 12.0000 | OK
+Cargo C5 | Used: 9.9667 | Minimum: 3.0000 | Maximum: 10.0000 | OK
+Cargo C6 | Used: 4.2000 | Minimum: 4.2000 | Maximum: 14.0000 | OK
+
+[BALANCE CONSTRAINTS]
+Compartment 1 utilization: 100.0000%
+Compartment 2 utilization: 100.0000%
+Compartment 3 utilization: 100.0000%
+
+[FINAL STATUS]
+ALL CONSTRAINTS SATISFIED.
+=================================================================
+
+
+======================================================================
+             POPULATION FEASIBILITY
+======================================================================
+Final population size: 100
+Feasible individuals: 100
+Infeasible individuals: 0
+Feasibility rate: 100.00%
+
+
+======================================================================
+             SAVING EXPERIMENTAL RESULTS
+======================================================================
+
+RESULTS SAVED SUCCESSFULLY
+CSV: results\S5_results.csv
+Best solution and histories saved in: results
+
+
+======================================================================
+             GENETIC ALGORITHM COMPLETED
+======================================================================

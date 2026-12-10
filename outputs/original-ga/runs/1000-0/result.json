@@ -1,0 +1,11 @@
+{
+  "cargoes": 1000,
+  "minimum_pct": 0,
+  "generations": 200,
+  "population": 100,
+  "seed": 42,
+  "profit": 2775850.5027093906,
+  "elapsed_s": 229.08188680000603,
+  "cpu_s": 228.171875,
+  "manifest": "C:\\Users\\ts\\Documents\\study\\cplex\\outputs\\minimum-load-sweep\\minimum-00\\S6\\S6.dat"
+}

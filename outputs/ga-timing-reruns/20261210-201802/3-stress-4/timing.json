@@ -1,0 +1,13 @@
+{
+  "run": "3",
+  "implementation": "stress",
+  "cargoes": 4,
+  "population": 8,
+  "seed": 123,
+  "generations": 200,
+  "elapsed_s": 0.12879750000138301,
+  "cpu_s": 0.109375,
+  "internal_search_elapsed_s": 0.12122449999878881,
+  "lp_calls": 0,
+  "profit": 11389.784482758623
+}

@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S5,S5 - Combined Modifications,6,13119.672255254445,True,7.171875,7.1678068000182975,100,0,100.0

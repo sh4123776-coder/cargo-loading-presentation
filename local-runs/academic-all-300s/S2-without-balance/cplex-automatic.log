@@ -1,0 +1,30 @@
+
+<<< setup
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_TimeLimit                               300
+Tried aggregator 1 time.
+No LP presolve or aggregator reductions.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration log . . .
+Iteration:     1   Scaled dual infeas =          5539.999993
+Iteration:     4   Dual objective     =         15972.093023
+CPLEX status code: 1
+TIMED,S2-without-balance,1,0.001,11686.5
+LOAD,1,3,6.9
+LOAD,1,7,3.1
+LOAD,2,1,5.4
+LOAD,2,4,3.1
+LOAD,2,6,4.2
+LOAD,2,8,3.3
+LOAD,3,2,4.5
+LOAD,3,4,0.5
+LOAD,3,5,3
+main returns 0
+
+<<< main
+
+
+<<< done
+

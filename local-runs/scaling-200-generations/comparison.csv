@@ -1,0 +1,2 @@
+cargoes,variables,constraints,cplex_status,cplex_profit,cplex_solver_cpu_s,cplex_solver_wall_s,cplex_process_wall_s,highs_optimum,highs_wall_s,ga_seed,ga_population,ga_generations,ga_initial_profit,ga_profit,ga_gap_pct,ga_feasible,ga_cpu_s,ga_wall_s
+334,1002,674,Community Edition limit (1016),,,,0.07790780000505038,958600.2999999997,0.022085100004915148,123,100,200,916439.9307266179,945435.7182413919,1.3733129187011277,True,138.203125,139.01734700001543

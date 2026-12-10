@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Status,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S6,S6 - Modified balance coefficients,4,Feasible,9712.999685504927,True,5.96875,6.005024400001275,100,0,100.0

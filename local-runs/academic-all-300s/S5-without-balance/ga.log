@@ -1,0 +1,57 @@
+
+=======================================================
+GENETIC ALGORITHM: S5
+S5 - Combined Changes
+=======================================================
+
+Initial population created.
+Population size: 100
+Number of cargoes: 6
+Generation   0 | Best fitness: 13077.65 | Best feasible profit: 13077.65 | Feasible: 100
+Generation  10 | Best fitness: 13121.31 | Best feasible profit: 13121.31 | Feasible: 100
+Generation  20 | Best fitness: 13121.86 | Best feasible profit: 13121.86 | Feasible: 100
+Generation  30 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  40 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  50 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  60 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  70 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  80 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation  90 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 100 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 110 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 120 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 130 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 140 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 150 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 160 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 170 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 180 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 190 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+Generation 200 | Best fitness: 13123.00 | Best feasible profit: 13123.00 | Feasible: 100
+
+Applying local search...
+
+Best feasible solution:
+         C1      C2   C3   C4      C5   C6
+Front   0.0  1.3279  0.0  0.0  9.6721  0.0
+Middle  5.4  0.4486  6.9  0.0  0.0514  4.2
+Back    0.0  5.1235  0.0  3.6  0.2765  0.0
+
+Best feasible profit:
+13123.0 $
+
+Weight used:
+[11. 17.  9.]
+
+Volume used:
+[5892.63131232 8718.31509217 4878.0535955 ]
+
+Cargo transported:
+[ 5.4  6.9  6.9  3.6 10.   4.2]
+
+Feasible: True
+
+CPU time: 4.125 seconds
+Wall time: 4.2053 seconds
+
+Dataset completed: S5

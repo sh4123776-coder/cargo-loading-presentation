@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S3,S3 - Increased Capacities,4,14216.366893110544,True,5.5625,5.599030799996399,100,0,100.0

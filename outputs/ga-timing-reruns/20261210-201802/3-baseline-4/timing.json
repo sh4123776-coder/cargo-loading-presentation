@@ -1,0 +1,13 @@
+{
+  "run": "3",
+  "implementation": "baseline",
+  "cargoes": 4,
+  "population": 100,
+  "seed": 42,
+  "generations": 200,
+  "elapsed_s": 5.315128900001582,
+  "cpu_s": 5.3125,
+  "internal_search_elapsed_s": 5.300743199994031,
+  "lp_calls": 2038,
+  "profit": 11876.757013882489
+}

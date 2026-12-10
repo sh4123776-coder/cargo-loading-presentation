@@ -1,0 +1,56 @@
+IBM ILOG CPLEX Optimization Studio Community Edition.  The CPLEX Optimizers will solve problems up to 1000 variables and 1000 constraints.
+Problem size limit exceeded.
+CP Optimizer Community Edition solves problems with search spaces up to 2^1000.
+Unrestricted version options (including academia) at https://ibm.biz/error1016
+
+
+<<< setup
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_ClockType                               1
+Tried aggregator 1 time.
+No LP presolve or aggregator reductions.
+Presolve time = 0.02 sec. (0.01 ticks)
+
+Iteration log . . .
+Iteration:     1   Scaled dual infeas =          2649.999997
+Iteration:     4   Dual objective     =         11144.166667
+CPLEX status code: 1
+Optimal profit ($): 9409
+Solver CPU seconds: 0.015625
+SUMMARY,S4,0,9409,0.015625
+Compartment,Cargo,Tonnes,ReducedCost,ProfitCoefficientLower,ProfitCoefficientUpper
+1,1,0,0,-2147483647,310
+1,2,1.1,0,380,380
+1,3,6.9,0,350,380
+1,4,0,0,-2147483647,285
+2,1,5.4,0,310,380
+2,2,5.7,0,380,380
+2,3,0,0,-2147483647,350
+2,4,1.7,0,285,285
+3,1,0,0,-2147483647,310
+3,2,4.5,0,380,380
+3,3,0,0,-2147483647,350
+3,4,1.9,0,285,285
+Constraint,RHS,ShadowPrice,RHSLower,RHSUpper
+weightLimit[1],8,380,6.9,9.112307692
+volumeLimit[1],5440,0,4717,2147483647
+weightLimit[2],12.8,380,12.12,13.56
+volumeLimit[2],6960,0,6466,7402
+weightLimit[3],6.4,380,1.9,7.283076923
+volumeLimit[3],4240,0,3666,2147483647
+availability[1],18,0,5.4,2147483647
+minimumShipment[1],5.4,-70,2.494117647,8
+availability[2],15,0,11.3,2147483647
+minimumShipment[2],4.5,0,-2147483647,11.3
+availability[3],23,0,6.9,2147483647
+minimumShipment[3],6.9,-30,3.2,8
+availability[4],12,0,3.6,2147483647
+minimumShipment[4],3.6,-95,1.7,8.1
+main returns 0
+
+<<< main
+
+
+<<< done
+

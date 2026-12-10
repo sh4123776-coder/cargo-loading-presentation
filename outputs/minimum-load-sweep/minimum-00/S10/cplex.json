@@ -1,0 +1,8 @@
+{
+  "cplex_method": "automatic",
+  "cplex_status": "Optimal",
+  "cplex_status_code": 1,
+  "cplex_profit": 48411385.5,
+  "cplex_solver_wall_s": 1.477,
+  "cplex_process_wall_s": 1.841728499995952
+}

@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Status,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S4,S4 - Increased cargo volume,4,Feasible,9582.456378409357,True,6.359375,6.367565599997761,100,0,100.0

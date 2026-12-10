@@ -1,0 +1,13 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S1
+Description: S1 - Reduced weight capacities
+Population size: 100
+Number of generations: 200
+S1 is infeasible; GA was not run.
+Feasibility check: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+Result saved: C:\Users\ts\AppData\Local\Temp\cargo-fr-00a33\GA_with_balance\results\S1_results.csv

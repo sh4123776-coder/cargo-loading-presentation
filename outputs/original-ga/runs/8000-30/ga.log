@@ -1,0 +1,59 @@
+
+
+======================================================================
+             GENETIC ALGORITHM
+======================================================================
+
+Selected dataset: S9
+Description: S9
+Population size: 100
+Number of generations: 200
+
+
+======================================================================
+             1. INITIAL POPULATION
+======================================================================
+
+Generating feasible initial population...
+Initial population generated successfully.
+Population shape: (100, 3, 8000)
+Feasible individuals: 100
+Infeasible individuals: 0
+
+
+======================================================================
+             2. FITNESS EVALUATION
+======================================================================
+Best initial profit: 22116602.6781 $
+Average initial profit: 22087741.2567 $
+
+
+======================================================================
+             3. GENETIC ALGORITHM
+======================================================================
+Generation   1/200 | Best: 22116602.6781 $ | Average: 22100157.5069 $ | Feasible: 100
+Traceback (most recent call last):
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\benchmark_original_balanced.py", line 88, in <module>
+    run(Path(sys.argv[1]), "--probe" in sys.argv[2:])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\benchmark_original_balanced.py", line 70, in run
+    result = main.run_genetic_algorithm()
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\GA_with_balance\main.py", line 342, in run_genetic_algorithm
+    child2 = mutate(child2)
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\GA_with_balance\operators.py", line 270, in mutate
+    random_solution = generate_feasible_chromosome()
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\GA_with_balance\operators.py", line 110, in generate_feasible_chromosome
+    result = linprog(
+        c=objective,
+    ...<5 lines>...
+        method="highs"
+    )
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\.venv\Lib\site-packages\scipy\optimize\_linprog.py", line 660, in linprog
+    sol = _linprog_highs(lp, solver=highs_solvers[meth],
+                         **solver_options)
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\.venv\Lib\site-packages\scipy\optimize\_linprog_highs.py", line 320, in _linprog_highs
+    A = np.vstack((A_ub, A_eq))
+  File "C:\Users\ts\Documents\study\cplex\genetic-algorithm\.venv\Lib\site-packages\numpy\_core\shape_base.py", line 290, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 2.86 GiB for an array with shape (16008, 24000) and data type float64

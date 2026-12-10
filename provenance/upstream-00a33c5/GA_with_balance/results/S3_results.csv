@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Status,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S3,S3 - Reduced cargo availability,4,Feasible,9685.000000000011,True,5.71875,5.765570600000501,100,0,100.0

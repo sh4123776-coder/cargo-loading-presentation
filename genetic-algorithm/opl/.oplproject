@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project>
+  <version>1.0</version>
+  <description>Aircraft cargo loading benchmark</description>
+  <configs>
+    <config name="S0 without balance" category="opl" default="true">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S0.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S0 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S0.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+    <config name="S1 without balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S1.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S1 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S1.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+    <config name="S2 without balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S2.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S2 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S2.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+    <config name="S3 without balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S3.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S3 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S3.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+    <config name="S4 without balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S4.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S4 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S4.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+    <config name="S5 without balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S5.dat" type="data" />
+      <ref name="without-balance.dat" type="data" />
+    </config>
+    <config name="S5 with balance" category="opl">
+      <ref name="CargoLoading.mod" type="model" />
+      <ref name="S5.dat" type="data" />
+      <ref name="with-balance.dat" type="data" />
+    </config>
+  </configs>
+</project>

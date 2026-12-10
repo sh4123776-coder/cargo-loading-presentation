@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S7,S7,2000,5526641.768369082,True,965.921875,985.3774546999994,100,0,100.0

@@ -1,0 +1,2 @@
+Dataset,Description,Number of Cargoes,Best Profit,Feasible,CPU Time,Wall Time,Feasible Individuals,Infeasible Individuals,Feasibility Rate (%)
+S2,S2 - Eight Cargoes,8,11686.500000000007,True,6.875,6.973801000014646,100,0,100.0
